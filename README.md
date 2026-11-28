@@ -1,3 +1,6 @@
+# lIve Demo
+Try it here: [TimberSmart AI Live](https://akhil-timbersmart.streamlit.app)
+
 # TimberSmart AI - Country Wood Waste Reduction App
 
 A Python + Streamlit app that helps timber workers decide whether to cut a tree, best use, and cut plan to reduce waste.
